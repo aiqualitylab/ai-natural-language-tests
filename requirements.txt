@@ -3,7 +3,7 @@ langgraph==0.6.11
 langchain-community==0.3.21
 langchain-huggingface==0.3.1
 langchain-core==0.3.86
-faiss-cpu==1.16.0
+faiss-cpu==1.16.1
 sentence-transformers==6.3.0
 python-dotenv==1.2.4
 requests==2.34.2
